@@ -1,0 +1,64 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:29:26,718 [    INFO] Validating 32 files
+2026-12-22 14:29:34,972 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:35,063 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:35,643 [    INFO] [1/32] sub-ANM-0176/sub-ANM-0176_ses-20211108_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:35,676 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:35,718 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:35,739 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:35,940 [    INFO] [2/32] sub-ANM-0170/sub-ANM-0170_ses-20210906_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:36,152 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:36,276 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:36,437 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:29:36,764 [    INFO] [3/32] sub-ANM-0190/sub-ANM-0190_ses-20211203_behavior+ecephys+ogen.nwb: 3 issues
+2026-12-22 14:29:37,069 [    INFO] [4/32] sub-ANM-0170/sub-ANM-0170_ses-20210905_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:37,104 [    INFO] [5/32] sub-ANM-0179/sub-ANM-0179_ses-20211121_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:37,107 [    INFO] [6/32] sub-ANM-0190/sub-ANM-0190_ses-20211130_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:37,412 [    INFO] [7/32] sub-ANM-0174/sub-ANM-0174_ses-20210910_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:37,921 [    INFO] [8/32] sub-ANM-0174/sub-ANM-0174_ses-20210915_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:37,967 [    INFO] [9/32] sub-ANM-0174/sub-ANM-0174_ses-20210909_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:38,561 [    INFO] [10/32] sub-ANM-0190/sub-ANM-0190_ses-20211202_behavior+ecephys+ogen.nwb: 3 issues
+2026-12-22 14:29:38,701 [    INFO] [11/32] sub-ANM-0180/sub-ANM-0180_ses-20211122_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:39,755 [    INFO] [12/32] sub-ANM-0171/sub-ANM-0171_ses-20210920_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:39,758 [    INFO] [13/32] sub-ANM-0180/sub-ANM-0180_ses-20211121_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:39,939 [    INFO] [14/32] sub-ANM-0171/sub-ANM-0171_ses-20210926_behavior+ecephys+ogen.nwb: 3 issues
+2026-12-22 14:29:40,943 [    INFO] [15/32] sub-ANM-0172/sub-ANM-0172_ses-20210907_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:41,103 [    INFO] [16/32] sub-ANM-0188/sub-ANM-0188_ses-20211202_behavior+ecephys+ogen.nwb: 3 issues
+2026-12-22 14:29:41,292 [    INFO] [17/32] sub-ANM-0171/sub-ANM-0171_ses-20210922_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:41,333 [    INFO] [18/32] sub-ANM-0188/sub-ANM-0188_ses-20211130_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:41,349 [    INFO] [19/32] sub-ANM-0188/sub-ANM-0188_ses-20211203_behavior+ecephys+ogen.nwb: 3 issues
+2026-12-22 14:29:42,103 [    INFO] [20/32] sub-ANM-0173/sub-ANM-0173_ses-20210928_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:42,924 [    INFO] [21/32] sub-ANM-0173/sub-ANM-0173_ses-20211004_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:43,124 [    INFO] [22/32] sub-ANM-0173/sub-ANM-0173_ses-20211001_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:43,836 [    INFO] [23/32] sub-ANM-0181/sub-ANM-0181_ses-20211120_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:43,991 [    INFO] [24/32] sub-ANM-0178/sub-ANM-0178_ses-20211118_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:44,010 [    INFO] [25/32] sub-ANM-0173/sub-ANM-0173_ses-20211002_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:44,072 [    INFO] [26/32] sub-ANM-0181/sub-ANM-0181_ses-20211121_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:44,281 [    INFO] [27/32] sub-ANM-0181/sub-ANM-0181_ses-20211118_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:44,901 [    INFO] [28/32] sub-ANM-0178/sub-ANM-0178_ses-20211116_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:45,565 [    INFO] [29/32] sub-ANM-0178/sub-ANM-0178_ses-20211120_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:45,766 [    INFO] [30/32] sub-ANM-0178/sub-ANM-0178_ses-20211122_behavior+ecephys.nwb: 2 issues
+2026-12-22 14:29:45,911 [    INFO] [31/32] sub-ANM-0178/sub-ANM-0178_ses-20211115_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:46,006 [    INFO] [32/32] sub-ANM-0178/sub-ANM-0178_ses-20211121_behavior+ecephys+ogen.nwb: 2 issues
+2026-12-22 14:29:47,334 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 101
+By severity:
+  WARNING: 69
+  INFO: 32
+By validator:
+  nwbinspector: 69
+  dandi: 32
+By standard:
+  N/A: 69
+  DANDI-LAYOUT: 32
+2026-12-22 14:29:47,334 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.29.25Z-4330.log
+2026-12-22 14:29:47,944 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.29.47Z-13025.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
